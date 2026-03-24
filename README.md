@@ -1,4 +1,3 @@
-# 5 Best Kratom Brands for Red Borneo Kratom: Top Picks for Deep Relaxation
 
 Red Borneo kratom is the **go-to strain for serious relaxation seekers.**
 
